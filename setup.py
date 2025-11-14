@@ -42,6 +42,7 @@ setuptools.setup(
     url="http://appier-extras-api.hive.pt",
     zip_safe=False,
     packages=["appier_admin", "appier_export"],
+    test_suite="appier_admin.test",
     package_dir={"": os.path.normpath("src")},
     install_requires=["appier"],
     classifiers=[
